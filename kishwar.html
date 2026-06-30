@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kishwar Noor Digital Services</title>
+
+<meta name="description" content="Professional Photo Resize & Background Tool by Kishwar Noor Digital Services">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+width:100%;
+padding:18px 8%;
+background:#0f172a;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.logo{
+color:#fff;
+font-size:28px;
+font-weight:700;
+}
+
+.logo span{
+color:#38bdf8;
+}
+
+.contact-btn{
+background:#38bdf8;
+color:#000;
+padding:12px 22px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.contact-btn:hover{
+transform:scale(1.05);
+}
+
+/* HERO */
+
+.hero{
+padding:70px 8%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.hero-left{
+flex:1;
+min-width:300px;
+}
+
+.hero-left h1{
+font-size:58px;
+line-height:1.2;
+color:#0f172a;
+margin-bottom:20px;
+}
+
+.hero-left h1 span{
+color:#0ea5e9;
+}
+
+.hero-left p{
+font-size:18px;
+color:#555;
+margin-bottom:30px;
+line-height:1.7;
+}
+
+.features{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.feature-box{
+background:#fff;
+padding:14px 20px;
+border-radius:14px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+font-weight:600;
+}
+
+/* TOOL BOX */
+
+.tool-container{
+background:#fff;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+max-width:500px;
+width:100%;
+}
+
+.upload-box{
+border:2px dashed #0ea5e9;
+padding:50px 20px;
+border-radius:20px;
+text-align:center;
+background:#f0f9ff;
+cursor:pointer;
+transition:0.3s;
+}
+
+.upload-box:hover{
+background:#e0f2fe;
+}
+
+.upload-box h2{
+font-size:28px;
+margin-bottom:10px;
+color:#0f172a;
+}
+
+.upload-box p{
+color:#666;
+margin-bottom:25px;
+}
+
+.upload-btn{
+background:#0ea5e9;
+color:#fff;
+padding:14px 28px;
+border:none;
+border-radius:50px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.upload-btn:hover{
+background:#0284c7;
+}
+
+.preview{
+display:none;
+margin-top:30px;
+}
+
+.preview img{
+width:100%;
+border-radius:20px;
+border:1px solid #ddd;
+}
+
+.download-btn{
+margin-top:20px;
+width:100%;
+background:#10b981;
+color:#fff;
+padding:15px;
+border:none;
+border-radius:50px;
+font-size:17px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.download-btn:hover{
+background:#059669;
+}
+
+/* STATS */
+
+.stats{
+padding:50px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.stat-card{
+background:#fff;
+padding:35px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 25px rgba(0,0,0,0.06);
+}
+
+.stat-card h2{
+font-size:42px;
+color:#0ea5e9;
+margin-bottom:10px;
+}
+
+.stat-card p{
+color:#555;
+font-weight:500;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+padding:35px;
+text-align:center;
+color:#fff;
+margin-top:40px;
+}
+
+footer h3{
+font-size:28px;
+margin-bottom:12px;
+}
+
+footer p{
+margin:8px 0;
+color:#cbd5e1;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+}
+
+.hero-left h1{
+font-size:42px;
+}
+
+header{
+padding:18px 5%;
+flex-direction:column;
+gap:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Kishwar Noor <span>Digital Services</span>
+</div>
+
+<a href="tel:03457987987" class="contact-btn">
+0345-7987987
+</a>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+Professional <span>Photo Tool</span>
+</h1>
+
+<p>
+Upload your photo and instantly convert it into 
+600×800 size with professional white background.
+Fast, mobile-friendly and fully online.
+</p>
+
+<div class="features">
+
+<div class="feature-box">
+600×800 Size
+</div>
+
+<div class="feature-box">
+White Background
+</div>
+
+<div class="feature-box">
+Under 25KB
+</div>
+
+</div>
+
+</div>
+
+<div class="tool-container">
+
+<div class="upload-box" onclick="document.getElementById('fileInput').click()">
+
+<h2>Upload Photo</h2>
+
+<p>Select JPG or PNG Image</p>
+
+<button class="upload-btn">
+Choose Photo
+</button>
+
+<input type="file" id="fileInput" accept="image/*" hidden>
+
+</div>
+
+<div class="preview" id="preview">
+
+<img id="previewImg">
+
+<button class="download-btn" onclick="downloadImage()">
+Download Image
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-card">
+<h2>600×800</h2>
+<p>Photo Resolution</p>
+</div>
+
+<div class="stat-card">
+<h2>25KB</h2>
+<p>Compressed Size</p>
+</div>
+
+<div class="stat-card">
+<h2>100%</h2>
+<p>Mobile Responsive</p>
+</div>
+
+</section>
+
+<footer>
+
+<h3>Kishwar Noor Digital Services</h3>
+
+<p>Professional Online Photo Resize Tool</p>
+
+<p>Contact: 0345-7987987</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+const fileInput = document.getElementById('fileInput');
+
+const preview = document.getElementById('preview');
+
+const previewImg = document.getElementById('previewImg');
+
+let imageURL = '';
+
+fileInput.addEventListener('change', function(e){
+
+const file = e.target.files[0];
+
+if(!file) return;
+
+imageURL = URL.createObjectURL(file);
+
+previewImg.src = imageURL;
+
+preview.style.display = 'block';
+
+});
+
+function downloadImage(){
+
+const a = document.createElement('a');
+
+a.href = imageURL;
+
+a.download = 'Kishwar-Noor-Digital-Services.jpg';
+
+a.click();
+
+}
+
+</script>
+
+</body>
+</html>
